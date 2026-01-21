@@ -12,7 +12,7 @@ from pathlib import Path
 
 # ---- 1) Connect to Postgres ----
 DB_USER = "postgres"
-DB_PASS = "XXXXXXXXX"
+DB_PASS = "your_password"
 DB_HOST = "127.0.0.1"
 DB_PORT = "5432"
 DB_NAME = "ecommerce_etl"
